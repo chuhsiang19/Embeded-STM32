@@ -1,0 +1,146 @@
+T592C 000:466.354   SEGGER J-Link V7.96 Log File
+T592C 000:467.072   DLL Compiled: Mar  7 2024 16:45:42
+T592C 000:467.159   Logging started @ 2026-12-17 12:53
+T592C 000:467.221   Process: D:\SoftWare\Keil5\UV4\UV4.exe
+T592C 000:467.295 - 467.283ms
+T592C 000:467.374 JLINK_SetWarnOutHandler(...)
+T592C 000:467.438 - 0.073ms
+T592C 000:467.503 JLINK_OpenEx(...)
+T592C 000:477.353   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T592C 000:479.776   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T592C 000:480.891   Decompressing FW timestamp took 605 us
+T592C 000:493.494   Hardware: V9.40
+T592C 000:493.695   S/N: 69405585
+T592C 000:494.020   OEM: SEGGER
+T592C 000:494.164   Feature(s): RDI, GDB, FlashDL, FlashBP, JFlash
+T592C 000:497.859   Bootloader: (Could not read)
+T592C 000:500.600   TELNET listener socket opened on port 19021
+T592C 000:501.299   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T592C 000:501.650   WEBSRV Webserver running on local port 19080
+T592C 000:501.877   Looking for J-Link GUI Server exe at: D:\SoftWare\Keil5\ARM\Segger\JLinkGUIServer.exe
+T592C 000:502.380   Looking for J-Link GUI Server exe at: C:\Program Files\SEGGER\JLink_V796\JLinkGUIServer.exe
+T592C 000:502.579   Forking J-Link GUI Server: C:\Program Files\SEGGER\JLink_V796\JLinkGUIServer.exe
+T592C 000:579.282   J-Link GUI Server info: "J-Link GUI server V7.96 "
+T592C 000:584.453 - 115.643ms returns "O.K."
+T592C 000:584.577 JLINK_GetEmuCaps()
+T592C 000:584.630 - 0.038ms returns 0xB9FF7BBF
+T592C 000:584.661 JLINK_TIF_GetAvailable(...)
+T592C 000:585.290 - 0.629ms
+T592C 000:585.356 JLINK_SetErrorOutHandler(...)
+T592C 000:585.383 - 0.027ms
+T592C 000:585.862 JLINK_ExecCommand("ProjectFile = "D:\github\Embeded-STM32\2026_11_01\project-led\MDK-ARM\JLinkSettings.ini"", ...). 
+T592C 000:645.137   Ref file found at: D:\SoftWare\Keil5\ARM\Segger\JLinkDevices.ref
+T592C 000:645.777   REF file references invalid XML file: C:\Program Files\SEGGER\JLink_V796\JLinkDevices.xml
+T592C 000:795.358 - 209.501ms returns 0x00
+T592C 000:795.540 JLINK_ExecCommand("Device = STM32F411CEUx", ...). 
+T592C 000:799.466   Device "STM32F411CE" selected.
+T592C 000:800.942 - 5.374ms returns 0x00
+T592C 000:800.995 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T592C 000:801.037 - 0.004ms returns 0x01
+T592C 000:801.099 JLINK_GetHardwareVersion()
+T592C 000:801.156 - 0.035ms returns 94000
+T592C 000:801.191 JLINK_GetDLLVersion()
+T592C 000:801.221 - 0.030ms returns 79600
+T592C 000:801.254 JLINK_GetOEMString(...)
+T592C 000:801.287 JLINK_GetFirmwareString(...)
+T592C 000:801.318 - 0.030ms
+T592C 000:801.357 JLINK_GetDLLVersion()
+T592C 000:801.388 - 0.030ms returns 79600
+T592C 000:801.422 JLINK_GetCompileDateTime()
+T592C 000:801.453 - 0.031ms
+T592C 000:801.489 JLINK_GetFirmwareString(...)
+T592C 000:801.521 - 0.032ms
+T592C 000:801.556 JLINK_GetHardwareVersion()
+T592C 000:801.586 - 0.030ms returns 94000
+T592C 000:801.621 JLINK_GetSN()
+T592C 000:801.652 - 0.030ms returns 69405585
+T592C 000:801.685 JLINK_GetOEMString(...)
+T592C 000:801.725 JLINK_TIF_Select(JLINKARM_TIF_JTAG)
+T592C 000:806.374 - 4.648ms returns 0x00
+T592C 000:806.459 JLINK_HasError()
+T592C 000:806.547 JLINK_SetSpeed(5000)
+T592C 000:807.364 - 0.825ms
+T592C 000:807.967 JLINK_HasError()
+T592C 000:807.988 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T592C 000:807.999 - 0.011ms returns JLINKARM_RESET_TYPE_NORMAL
+T592C 000:808.016 JLINK_Reset()
+T592C 000:809.266   InitTarget() start
+T592C 000:809.300    J-Link Script File: Executing InitTarget()
+T592C 000:809.944   JTAG selected. Identifying JTAG Chain...
+T592C 000:812.288   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 000:813.015   Error: Scanning JTAG chain failed.
+T592C 000:813.037   Can not attach to CPU. Trying connect under reset.
+T592C 000:864.501   JTAG selected. Identifying JTAG Chain...
+T592C 000:867.762   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 000:869.204   Error: Scanning JTAG chain failed.
+T592C 000:869.421   Connecting to CPU via connect under reset failed.
+T592C 000:921.087   InitTarget() end - Took 111ms
+T592C 000:922.375   Connect failed. Resetting via Reset pin and trying again.
+T592C 000:986.813   InitTarget() start
+T592C 000:987.037    J-Link Script File: Executing InitTarget()
+T592C 000:989.019   JTAG selected. Identifying JTAG Chain...
+T592C 000:991.855   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 000:992.810   Error: Scanning JTAG chain failed.
+T592C 000:992.911   Can not attach to CPU. Trying connect under reset.
+T592C 001:045.423   JTAG selected. Identifying JTAG Chain...
+T592C 001:047.759   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:050.156   Error: Scanning JTAG chain failed.
+T592C 001:050.280   Connecting to CPU via connect under reset failed.
+T592C 001:101.761   InitTarget() end - Took 114ms
+T592C 001:101.878 - 293.860ms
+T592C 001:102.127 JLINK_GetIdData(pIdData)
+T592C 001:102.987   InitTarget() start
+T592C 001:103.085    J-Link Script File: Executing InitTarget()
+T592C 001:103.855   JTAG selected. Identifying JTAG Chain...
+T592C 001:106.103   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:107.068   Error: Scanning JTAG chain failed.
+T592C 001:107.173   Can not attach to CPU. Trying connect under reset.
+T592C 001:160.229   JTAG selected. Identifying JTAG Chain...
+T592C 001:163.849   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:164.828   Error: Scanning JTAG chain failed.
+T592C 001:164.928   Connecting to CPU via connect under reset failed.
+T592C 001:216.255   InitTarget() end - Took 113ms
+T592C 001:216.361   Connect failed. Resetting via Reset pin and trying again.
+T592C 001:280.422   InitTarget() start
+T592C 001:280.707    J-Link Script File: Executing InitTarget()
+T592C 001:281.974   JTAG selected. Identifying JTAG Chain...
+T592C 001:286.022   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:287.893   Error: Scanning JTAG chain failed.
+T592C 001:288.081   Can not attach to CPU. Trying connect under reset.
+T592C 001:344.946   JTAG selected. Identifying JTAG Chain...
+T592C 001:348.082   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:352.736   Error: Scanning JTAG chain failed.
+T592C 001:352.889   Connecting to CPU via connect under reset failed.
+T592C 001:404.101   InitTarget() end - Took 123ms
+T592C 001:404.304 - 302.178ms
+T592C 001:404.422 JLINK_GetIdData(pIdData)
+T592C 001:406.052   InitTarget() start
+T592C 001:406.231    J-Link Script File: Executing InitTarget()
+T592C 001:407.385   JTAG selected. Identifying JTAG Chain...
+T592C 001:411.154   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:412.701   Error: Scanning JTAG chain failed.
+T592C 001:412.976   Can not attach to CPU. Trying connect under reset.
+T592C 001:466.613   JTAG selected. Identifying JTAG Chain...
+T592C 001:469.478   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:470.957   Error: Scanning JTAG chain failed.
+T592C 001:471.135   Connecting to CPU via connect under reset failed.
+T592C 001:522.994   InitTarget() end - Took 116ms
+T592C 001:523.174   Connect failed. Resetting via Reset pin and trying again.
+T592C 001:588.721   InitTarget() start
+T592C 001:588.916    J-Link Script File: Executing InitTarget()
+T592C 001:591.625   JTAG selected. Identifying JTAG Chain...
+T592C 001:595.066   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:596.235   Error: Scanning JTAG chain failed.
+T592C 001:596.407   Can not attach to CPU. Trying connect under reset.
+T592C 001:648.535   JTAG selected. Identifying JTAG Chain...
+T592C 001:652.272   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T592C 001:653.651   Error: Scanning JTAG chain failed.
+T592C 001:653.801   Connecting to CPU via connect under reset failed.
+T592C 001:705.543   InitTarget() end - Took 116ms
+T592C 001:705.690 - 301.267ms
+T592C 001:736.669 JLINK_GetFirmwareString(...)
+T592C 001:736.795 - 0.126ms
+T592C 009:580.894 JLINK_Close()
+T592C 009:623.706 - 42.809ms
+T592C 009:623.861   
+T592C 009:623.906   Closed

@@ -1,0 +1,24 @@
+--cpu=Cortex-M4.fp.sp
+"..\out\startup_stm32f411xe.o"
+"..\out\main.o"
+"..\out\gpio.o"
+"..\out\stm32f4xx_it.o"
+"..\out\stm32f4xx_hal_msp.o"
+"..\out\stm32f4xx_hal_rcc.o"
+"..\out\stm32f4xx_hal_rcc_ex.o"
+"..\out\stm32f4xx_hal_flash.o"
+"..\out\stm32f4xx_hal_flash_ex.o"
+"..\out\stm32f4xx_hal_flash_ramfunc.o"
+"..\out\stm32f4xx_hal_gpio.o"
+"..\out\stm32f4xx_hal_dma_ex.o"
+"..\out\stm32f4xx_hal_dma.o"
+"..\out\stm32f4xx_hal_pwr.o"
+"..\out\stm32f4xx_hal_pwr_ex.o"
+"..\out\stm32f4xx_hal_cortex.o"
+"..\out\stm32f4xx_hal.o"
+"..\out\stm32f4xx_hal_exti.o"
+"..\out\system_stm32f4xx.o"
+--library_type=microlib --strict --scatter "..\Out\project-led.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "..\List\project-led.map" -o ..\Out\project-led.axf
