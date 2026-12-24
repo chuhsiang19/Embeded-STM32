@@ -1,0 +1,24 @@
+T0884 014:127.493   SEGGER J-Link V7.96 Log File
+T0884 014:155.453   DLL Compiled: Mar  7 2024 16:45:42
+T0884 014:155.501   Logging started @ 2026-12-23 10:12
+T0884 014:155.541   Process: D:\SoftWare\Keil5\UV4\UV4.exe
+T0884 014:155.592 - 14155.584ms
+T0884 014:155.661 JLINK_SetWarnOutHandler(...)
+T0884 014:155.704 - 0.049ms
+T0884 014:155.747 JLINK_OpenEx(...)
+T0884 014:159.222   
+  ***** Error: 
+T0884 014:159.309   Cannot connect to J-Link.
+T0884 014:159.520 - 3.766ms returns "Cannot connect to J-Link."
+T0884 014:160.238 
+  ***** Warning: 
+T0884 014:160.312 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T0884 014:160.378 JLINK_GetHardwareVersion()
+T0884 014:162.630   
+  ***** Error: 
+T0884 014:163.030   Cannot connect to J-Link.
+T0884 014:163.114 - 2.736ms
+T0884 017:304.712 JLINK_Close()
+T0884 017:305.292 - 0.578ms
+T0884 017:305.424   
+T0884 017:305.472   Closed
